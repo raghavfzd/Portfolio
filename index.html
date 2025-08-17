@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raghav Agrawal | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1 class="logo">Raghav</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Raghav Agrawal</h1>
+      <p>Frontend Developer | Creative Designer</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+    <div class="hero-photo reveal">
+      <img src="images/my-photo.jpg" alt="Raghav Agrawal">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about reveal">
+    <h2>About Me</h2>
+    <p>
+      Passionate Frontend Developer skilled in building modern, responsive websites.
+      Experienced in HTML, CSS, JavaScript, and React. I enjoy transforming ideas into
+      beautiful, user-friendly web experiences.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+
+  <a href="https://raghavfzd.github.io/E-commerce/" target="_blank" class="project reveal">
+    <img src="images\ecommerce.png" alt="E-Commerce Website">
+    <h3>E-Commerce Website</h3>
+    <p>A responsive e-commerce frontend with product listing and cart functionality.</p>
+  </a>
+
+  <a href="https://your-portfolio-link.com" target="_blank" class="project reveal">
+    <img src="images/portfolio.jpg" alt="Portfolio Website">
+    <h3>Portfolio Website</h3>
+    <p>A personal portfolio showcasing projects, skills, and contact details.</p>
+  </a>
+
+
+  <a href="https://raghavfzd.github.io/Community-Event/" target="_blank" class="project reveal">
+    <img src="images/taskmanager.jpg" alt="Task Manager">
+    <h3>Community Event Tracker</h3>
+    <p>A simple task manager to add, delete, and track daily tasks.</p>
+  </a>
+
+</div>
+
+
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact reveal">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:raghav2303fzd@gmail.com">raghav2303fzd@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/raghav-agrawal-93381b276/" target="_blank">
+      linkedin.com/in/raghav-agrawal
+    </a></p>
+  </section>
+
+  <!-- Footer -->
+ <!-- Contact / Footer Section -->
+<footer>
+  <p>© 2025 Raghav Agrawal</p>
+  <p>
+    <a href="https://github.com/your-github-username" target="_blank">GitHub</a> |
+    <a href="https://www.linkedin.com/in/raghav-agrawal-93381b276/" target="_blank">LinkedIn</a>
+  </p>
+</footer>
+
+
+  <script>
+    // Scroll Reveal Animation
+    const reveals = document.querySelectorAll(".reveal");
+
+    window.addEventListener("scroll", () => {
+      for (let i = 0; i < reveals.length; i++) {
+        let windowHeight = window.innerHeight;
+        let elementTop = reveals[i].getBoundingClientRect().top;
+        let elementVisible = 100;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add("active");
+        } else {
+          reveals[i].classList.remove("active");
+        }
+      }
+    });
+  </script>
+</body>
+</html>
